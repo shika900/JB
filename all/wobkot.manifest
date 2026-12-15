@@ -1,0 +1,19 @@
+CACHE MANIFEST
+# SHIKA PlayStation Store v8
+
+CACHE:
+style.css
+waves.svg
+shika-logo.png
+goldhen_2.4b18.14.bin
+index.html
+wobkot/kernel.js
+wobkot/main.js
+wobkot/misc.js
+wobkot/userland.js
+wobkot/worker.js
+wobkot/ps4/afterglow.js
+wobkot/ps4/impl.js
+
+NETWORK:
+*
